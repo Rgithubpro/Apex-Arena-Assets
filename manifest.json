@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T13:14:49.580Z",
+  "generated": "2026-11-29T08:39:00.303Z",
   "bundles": {
     "assets/icons/profile-pictures.zip": {
       "hash": "d409ee30b78e1b80",
@@ -264,14 +264,19 @@
       "hash": "4b3aa4f9957bc04b",
       "size": 7006
     },
+    "js/admin/admin-sections.js": {
+      "hash": "203056ad6be6feb8",
+      "size": 24311,
+      "kind": "script"
+    },
     "js/data/auth.js": {
       "hash": "7578f1e6d7b233ee",
       "size": 34443,
       "kind": "module"
     },
     "js/pages/admin.js": {
-      "hash": "01112865a81eb082",
-      "size": 21694,
+      "hash": "df51efd5af85d3fb",
+      "size": 26157,
       "kind": "script"
     },
     "js/pages/battlepass.js": {
@@ -370,8 +375,8 @@
       "kind": "script"
     },
     "html/pages/admin.html": {
-      "hash": "b83fb4ea06deb41b",
-      "size": 250,
+      "hash": "3e874d2b43e847a2",
+      "size": 525,
       "kind": "page",
       "pageKey": "admin"
     },
@@ -490,8 +495,8 @@
       "pageKey": "welcome"
     },
     "css/pages/admin.css": {
-      "hash": "6c283dab32357d0f",
-      "size": 3738
+      "hash": "f37c8576a3060c32",
+      "size": 10286
     },
     "css/pages/battlepass.css": {
       "hash": "fca45a21031d36f1",

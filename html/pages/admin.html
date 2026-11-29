@@ -1,8 +1,14 @@
-<div id="admin-screen" class="page">
+<div id="admin-screen" class="page gated">
     <header id="admin-bar">
+        <button type="button" id="admin-menu" aria-label="Menu">☰</button>
         <button type="button" id="admin-back">← Back</button>
         <h1>Admin panel</h1>
         <span id="admin-role"></span>
     </header>
-    <main id="admin-main"></main>
+    <div id="admin-layout">
+        <nav id="admin-nav" aria-label="Admin sections"></nav>
+        <main id="admin-main"></main>
+    </div>
+    <div id="admin-scrim"></div>
+    <div id="admin-toasts" aria-live="polite"></div>
 </div>
